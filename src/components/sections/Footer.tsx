@@ -88,8 +88,8 @@ export function Footer() {
           © {new Date().getFullYear()} {B.legalName}. {B.city}.
         </p>
         <p className="mt-2 text-[14px] text-muted">
-          Website by{" "}
-          <a href="https://www.leeenterprisesunlimited.com/" target="_blank" rel="noopener" className="underline decoration-white/20 underline-offset-4 hover:text-text">Lee Enterprises Unlimited</a>
+          Built and operated by{" "}
+          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline decoration-white/40 underline-offset-4 hover:text-text">Lee Enterprises Unlimited</a>.
         </p>
       </div>
     </footer>
